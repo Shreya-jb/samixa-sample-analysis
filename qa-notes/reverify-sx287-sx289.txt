@@ -1,0 +1,1 @@
+Re-verify SX-287 (top-level construct edges) and SX-289 (implements/override edges) after HEL batches 66-72, 2026-12-01.
