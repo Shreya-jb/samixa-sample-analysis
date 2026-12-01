@@ -25,3 +25,5 @@ export function useThem(): Box {
   const col = Color.Red;
   return { a: col, b: 'y' };
 }
+
+// fresh re-analysis probe

@@ -27,3 +27,5 @@ namespace SampleTasks.Corner
     // Positional record — Amount and Currency should surface as members.
     public record Money(decimal Amount, string Currency);
 }
+
+// fresh re-analysis probe 20261201T055847Z
