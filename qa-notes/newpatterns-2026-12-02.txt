@@ -1,0 +1,1 @@
+New-pattern probe 2026-12-02: C# extension/partial/lambda/generic/async/property-getter; TS re-export/default/arrow-prop/getter/callback/optional-chain; Python from-import/module-alias.
