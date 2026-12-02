@@ -1,0 +1,3 @@
+*.sql -text
+dotnet/TaskTracker/Encoding/*.cs -text
+web/src/utf16_helper.ts -text
