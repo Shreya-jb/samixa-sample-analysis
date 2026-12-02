@@ -1,5 +1,5 @@
-from scripts.patterns.helpers import normalize_title
-import scripts.patterns.helpers as h
+from scripts.patterns.text_helpers import normalize_title
+import scripts.patterns.text_helpers as h
 
 
 def run(titles):
