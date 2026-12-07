@@ -1,0 +1,1 @@
+﻿Retest marker 07-12-2026: forces a fresh Context Engine analysis with the current analyzer.
