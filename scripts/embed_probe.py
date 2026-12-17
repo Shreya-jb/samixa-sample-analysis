@@ -74,3 +74,14 @@ def completion_ratio(tasks):
     ratio = done / len(tasks)
     print("completion ratio COMPUTED")
     return round(ratio, 2)
+
+
+def count_by_status(tasks):
+    counts = {"open": 0, "done": 0}
+    for task in tasks:
+        if task.get("done"):
+            counts["done"] += 1
+        else:
+            counts["open"] += 1
+    print("status counts ready")
+    return counts
