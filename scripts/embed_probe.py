@@ -1,5 +1,9 @@
 """Embedding reuse probe: six functions, each longer than eight lines."""
 
+# QA edge 2: comment and blank lines added at the top
+
+
+
 
 def tag_frequencies(tasks):
     counts = {}
