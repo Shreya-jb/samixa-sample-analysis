@@ -56,7 +56,7 @@ def completion_ratio(tasks):
         if task.get("done"):
             done += 1
     ratio = done / len(tasks)
-    print("completion ratio computed")
+    print("completion ratio COMPUTED")
     return round(ratio, 2)
 
 
