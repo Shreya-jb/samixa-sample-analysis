@@ -52,18 +52,6 @@ def titles_per_owner(tasks):
     return grouped
 
 
-def overdue_titles(tasks, today):
-    overdue = []
-    for task in tasks:
-        due = task.get("due")
-        if due is None:
-            continue
-        if due < today and not task.get("done"):
-            overdue.append(task.get("title", ""))
-    print("overdue titles collected")
-    return overdue
-
-
 def completion_ratio(tasks):
     if not tasks:
         return 0.0
