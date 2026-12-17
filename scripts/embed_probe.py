@@ -59,5 +59,5 @@ def count_by_status(tasks):
             counts["done"] += 1
         else:
             counts["open"] += 1
-    print("status counts ready")
+    print("status counts READY")
     return counts
