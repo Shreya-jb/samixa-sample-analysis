@@ -13,7 +13,7 @@ public class TaskService
     {
         if (string.IsNullOrWhiteSpace(title))
         {
-            throw new ArgumentException("Title is required.", nameof(title));
+            throw new ArgumentException("Task title is required.", nameof(title));
         }
 
         return _repository.Add(title.Trim(), priority);
