@@ -1,6 +1,18 @@
 """Embedding reuse probe: six functions, each longer than eight lines."""
 
 
+def tag_frequencies(tasks):
+    counts = {}
+    for task in tasks:
+        for tag in task.get("tags", []):
+            key = tag.strip().lower()
+            if not key:
+                continue
+            counts[key] = counts.get(key, 0) + 1
+    print("tag frequencies computed")
+    return counts
+
+
 def total_open_tasks(tasks):
     count = 0
     for task in tasks:
@@ -58,15 +70,3 @@ def completion_ratio(tasks):
     ratio = done / len(tasks)
     print("completion ratio COMPUTED")
     return round(ratio, 2)
-
-
-def tag_frequencies(tasks):
-    counts = {}
-    for task in tasks:
-        for tag in task.get("tags", []):
-            key = tag.strip().lower()
-            if not key:
-                continue
-            counts[key] = counts.get(key, 0) + 1
-    print("tag frequencies computed")
-    return counts
