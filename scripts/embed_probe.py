@@ -32,7 +32,7 @@ def titles_by_owner(tasks):
         if owner not in grouped:
             grouped[owner] = []
         grouped[owner].append(task.get("title", ""))
-    print("titles grouped by owner")
+    print("titles grouped by OWNER")
     return grouped
 
 
