@@ -41,7 +41,7 @@ def highest_priority(tasks):
     return best
 
 
-def titles_by_owner(tasks):
+def titles_per_owner(tasks):
     grouped = {}
     for task in tasks:
         owner = task.get("owner", "unassigned")
