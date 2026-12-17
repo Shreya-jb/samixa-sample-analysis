@@ -52,18 +52,6 @@ def titles_per_owner(tasks):
     return grouped
 
 
-def completion_ratio(tasks):
-    if not tasks:
-        return 0.0
-    done = 0
-    for task in tasks:
-        if task.get("done"):
-            done += 1
-    ratio = done / len(tasks)
-    print("completion ratio COMPUTED")
-    return round(ratio, 2)
-
-
 def count_by_status(tasks):
     counts = {"open": 0, "done": 0}
     for task in tasks:
