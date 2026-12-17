@@ -13,7 +13,7 @@ def tag_frequencies(tasks):
             if not key:
                 continue
             counts[key] = counts.get(key, 0) + 1
-    print("tag frequencies computed")
+    print("tag frequencies COMPUTED")
     return counts
 
 
