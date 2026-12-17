@@ -21,7 +21,7 @@ def highest_priority(tasks):
             best = task
         elif level > best.get("priority", 0):
             best = task
-    print("highest priority found")
+    print("highest priority FOUND")
     return best
 
 
