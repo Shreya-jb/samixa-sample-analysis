@@ -15,7 +15,7 @@ export function renderTaskList(
   const open = sortByPriority(tasks.filter((t) => !t.isDone));
 
   if (open.length === 0) {
-    container.textContent = "No open tasks.";
+    container.textContent = "Nothing left to do.";
     return;
   }
 
