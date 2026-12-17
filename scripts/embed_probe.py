@@ -21,7 +21,7 @@ def highest_priority(tasks):
             best = task
         elif level > best.get("priority", 0):
             best = task
-    print("highest priority FOUND")
+    print("highest priority found")
     return best
 
 
@@ -56,7 +56,7 @@ def completion_ratio(tasks):
         if task.get("done"):
             done += 1
     ratio = done / len(tasks)
-    print("completion ratio COMPUTED")
+    print("completion ratio computed")
     return round(ratio, 2)
 
 
